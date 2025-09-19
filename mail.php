@@ -42,8 +42,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if ($phone === '') { $errors[] = 'Telephone Number is required.'; }
     if ($email === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)) { $errors[] = 'Valid Email is required.'; }
     if ($purpose === '') { $errors[] = 'Contact Purpose is required.'; }
-    if ($course_heading === '' || $purpose == "administration" && $purpose == "other") { $errors[] = 'Course Heading is required.'; }
-    if ($message === '' || $purpose == "administration" && $purpose == "other") { $errors[] = 'Message is required.'; }
+    if ($course_heading === '' && ($purpose == "administration" || $purpose == "other")) { $errors[] = 'Course Heading is required.'; }
+    if ($message === '' && ($purpose == "administration" && $purpose == "other")) { $errors[] = 'Message is required.'; }
 
     if (!empty($errors)) {
         echo '<!DOCTYPE html>
