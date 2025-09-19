@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Educom - Education & LMS Template">
+
+    <!-- ========== Page Title ========== -->
+    <title>CEYLON INSTITUTE OF TECHNICAL EDUCATION AND TRAINING</title>
+
+  <!-- ========== Favicon Icon ========== -->
+  <link rel="shortcut icon" href="img/WhatsApp_Image_2025-09-17_at_09.41.21_a9587e89-removebg-preview.png" type="image/x-icon">
+
+    <!-- ========== Start Stylesheet ========== -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/font-awesome.min.css" rel="stylesheet" />
+    <link href="css/flaticon-set.css" rel="stylesheet" />
+    <link href="css/themify-icons.css" rel="stylesheet" />
+    <link href="css/magnific-popup.css" rel="stylesheet" />
+    <link href="css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="css/animate.css" rel="stylesheet" />
+    <link href="css/bootsnav.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet" />
+    <!-- ========== End Stylesheet ========== -->
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="assets/js/html5/html5shiv.min.js"></script>
+      <script src="assets/js/html5/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- ========== Google Fonts ========== -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700,800" rel="stylesheet">
+
+    <style>
+        /* Shared Header Styles */
+        .logo-section{background-color:aliceblue;padding:20px 0;border-bottom:2px solid #ccc;position:relative;z-index:1000;transition:.3s}
+        .main-logo{max-height:120px;width:auto;transition:.3s}
+        .menu-navbar{background:#fff;border-bottom:2px solid #ccc;position:relative;z-index:999;transition:.3s}
+        .menu-navbar.sticky{position:fixed;top:0;left:0;right:0;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+        .logo-section.logo-hidden{opacity:0 !important;visibility:hidden !important;transform:translateY(-100%) !important;height:0 !important;padding:0 !important;margin:0 !important;border:0 !important}
+        .menu-navbar .navbar-nav{float:none;text-align:center;width:100%}
+        .menu-navbar .navbar-nav>li{float:none;display:inline-block}
+        .menu-navbar .navbar-nav>li>a{padding:15px 20px}
+        @media (max-width:768px){
+          .logo-section{display:none}
+          .menu-navbar .navbar-nav{text-align:center;margin:0}
+          .menu-navbar .navbar-nav>li{display:block;width:100%;text-align:center}
+          .menu-navbar .navbar-nav>li>a{padding:10px 15px;display:block;width:100%}
+          .menu-navbar .navbar-header{position:relative;display:flex;align-items:center;justify-content:space-between;width:100%}
+          .menu-navbar .mobile-logo{display:block !important;margin:0;padding:5px 15px}
+          .menu-navbar .navbar-toggle{border:none;background:none;padding:8px 12px;margin-left:auto}
+          .menu-navbar .navbar-toggle .fa-bars{font-size:2rem;color:#000}
+          /* .logo{
+                margin-left: -30%
+        } */
+        }
+        /* Make photos stretch to match text height - only for sections with images (not the first section) */
+        .about-area.default-padding-bottom .about-items {
+            display: flex;
+            align-items: stretch;
+        }
+        
+        .about-area.default-padding-bottom .about-items .col-md-6 {
+            display: flex;
+            align-items: stretch;
+        }
+        
+        .about-area.default-padding-bottom .about-items .thumb {
+            display: flex;
+            align-items: stretch;
+        }
+        
+        .about-area.default-padding-bottom .about-items .thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+        
+        .about-area.default-padding-bottom .about-items .about-info {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .about-area.default-padding-bottom .about-items {
+                flex-direction: column;
+            }
+            
+            .about-area.default-padding-bottom .about-items .col-md-6 {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+            
+            .about-area.default-padding-bottom .about-items .thumb img {
+                height: 300px;
+            }
+        }
+    </style>
+
+    <style>
+  .social-icons {
+    text-align: center; /* footer center align */
+    margin-top: 15px;
+    align-items: center;
+  }
+
+  .social-icons a {
+    font-size: 32px; /* 🔹 icon size big */
+    color: #fff;     /* footer background dark na white icons neat ah theriym */
+    margin: 0 12px;  /* icons gap */
+    text-decoration: none;
+  }
+</style>
+
+</head>
+
+<body>
+
+    <!-- Preloader Start -->
+    
+    <!-- Preloader Ends -->
+
+    
+    
+    
+    
+    <!-- Logo Section -->
+    <div class="logo-section" id="logo-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12 text-center">
+            <a href="index.html">
+              <img src="img/New Project (6).png" alt="Logo" class="main-logo">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navbar Menu Section -->
+    <nav class="navbar navbar-default menu-navbar" id="menu-navbar">
+      <div class="container">
+        <div class="navbar-header">
+          <a class="navbar-brand mobile-logo" href="index.html" style="display: none;">
+            <img src="img/New Project (6).png" alt="Logo" class="logo" style="max-height:50px; width:auto;">
+          </a>
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-menu"
+                  aria-expanded="false" style="border:none; background:none;">
+            <i class="fa fa-bars" style="font-size: 2rem; color:#000;"></i>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="navbar-menu">
+      <ul class="nav navbar-nav" style="font-weight:600; font-size:larger;">
+        <li><a href="index.html" class="active" style="color: rgb(39, 1, 1);">Home</a></li>
+        <li><a href="about.html" style="color: rgb(51, 0, 255);">About Us</a></li>
+        <li><a href="course.html" style="color: rgb(39, 1, 1);">Courses</a></li>
+        <li><a href="event.html" style="color: rgb(39, 1, 1);">Event</a></li>
+        <li><a href="gallary.html" style="color: rgb(39, 1, 1);">Gallery</a></li>
+        <li><a href="#" style="color: rgb(39, 1, 1);">Student Portal</a></li>
+        <li><a href="contact.html" style="color: rgb(39, 1, 1);">Contact</a></li>
+      </ul>
+    </div>
+      </div>
+    </nav>
+
+    <script>
+      window.addEventListener('scroll', function(){
+        var st = document.body.scrollTop || document.documentElement.scrollTop;
+        var logo = document.getElementById('logo-section');
+        var menu = document.getElementById('menu-navbar');
+        if(st > 100){ if(logo) logo.classList.add('logo-hidden'); if(menu) menu.classList.add('sticky'); }
+        else { if(logo) logo.classList.remove('logo-hidden'); if(menu) menu.classList.remove('sticky'); }
+      });
+    </script>
+
+    <!-- Start Breadcrumb 
+    ============================================= -->
+    <div class="breadcrumb-area shadow dark bg-fixed text-center text-light" style="background-image: url(img/course2.jpg);">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12">
+                    <h1>About Us</h1>
+                   
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Breadcrumb -->
+
+    <!-- Start About 
+    ============================================= -->
+    <div class="about-area default-padding">
+        <div class="container">
+            <div class="row">
+                <div class="about-items">
+                    <div class="col-md-6 about-info">
+                        <h2>Welcome to NVQ</h2>
+                        <blockquote>
+                             Notification Vocational Qualification (NVQ) is career oriented education center that provide various kinds of training courses for vocational period. Under the supervision of expert faculties, students not only learn the best skills, but also feel confident about their job placements. We are aimed to create opportunities for students in the fields of Skill based vocational jobs. We believe in parting and spreading knowledge instead of teaching only. It is due to this spirit only that we are growing in our field.                                               </blockquote>
+                        
+                    </div>
+                    <div class="col-md-6 features text-light">
+                        <div class="row">
+                            <div class="equal-height col-md-6 col-sm-6">
+                                <div class="item mariner">
+                                    <a >
+                                        <div class="icon">
+                                            <i class="ti-panel"></i>
+                                        </div>
+                                        <div class="info">
+                                            <h2>30</h2>
+                                            <h4>Expert faculty</h4>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="equal-height col-md-6 col-sm-6">
+                                <div class="item brilliantrose">
+                                    <a >
+                                        <div class="icon">
+                                            <i class="ti-ruler-pencil"></i>
+                                        </div>
+                                        <div class="info">
+                                            <h2>68</h2>
+                                            <h4>Best Teachers</h4>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="equal-height col-md-6 col-sm-6">
+                                <div class="item casablanca">
+                                    <a >
+                                        <div class="icon">
+                                            <i class="ti-server"></i>
+                                        </div>
+                                        <div class="info">
+                                            <h2>80</h2>
+                                            <h4>Online Courses</h4>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="equal-height col-md-6 col-sm-6">
+                                <div class="item malachite">
+                                    <a >
+                                        <div class="icon">
+                                            <i class="ti-desktop"></i>
+                                        </div>
+                                        <div class="info">
+                                            <h2>689</h2>
+                                            <h4>Scholarship</h4>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div class="semester-apply">
+                            <div class="row">
+                                <div class="col-md-6 col-sm-6 item">
+                                    <h4>Semester Fall 2020</h4>
+                                    <p>
+                                        Affection additions nay. He no an nature ye talent houses wisdom.
+                                    </p>
+                                   
+                                </div>
+                                <div class="col-md-6 col-sm-6 item">
+                                    <h4>Scholarship</h4>
+                                    <p>
+                                        Northward affection additions nay. He no an nature ye talent houses.
+                                    </p>
+                                  
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End About -->
+      <div class="about-area default-padding-bottom">
+        <div class="container">
+            <div class="row">
+                <div class="about-items">
+
+                    <div class="col-md-6 thumb">
+                        <div class="thumb">
+                            <img src="img/17.jpg" alt="Thumb" style="width: 100%; height: auto; border-radius: 10px;">
+
+                        </div>
+                    </div>
+                    <div class="col-md-6 about-info">
+                        
+                        <blockquote>
+                            Notification Vocational Qualification (NVQ) is an autonomous organization created with a vision to educate people for self employment purpose in today environment through the concept of Industry Blended Education System. Notification Vocational Qualification (NVQ) is committed to provide high end quality education, training and expertise to enhance the intrinsic abilities and skills of the students. Main motive is to arrange a sound academic environment blended with industry experience for a complete learning. This is to ensure all round development of the students. Notification Vocational Qualification (NVQ) provides state of art technical & infrastructural knowledge and motivate students to realize their hidden potential. Notification Vocational Qualification (NVQ) promotes professionalism by training young men and women through modern scientific approach. Notification Vocational Qualification (NVQ) also offers consultancy in various functional areas of business & industry as well as it provides assistance to organization in recruitment and selection of quality personnel.  
+                        </blockquote>
+                        
+                
+                        
+                    </div>
+                    
+                </div>
+                <div class="about-items">
+                    
+                    <div class="col-md-6 about-info">
+                        
+                        <blockquote>
+                            The Institute has “Skill Development Courses” as it is a very effective and an efficient methodology of educating people with the help of real time working environment. This mode of education is necessary for country like Sri Lanka because it serves the dual purpose of best utilization of the educational resources and adequate human resource development. The classroom teaching is backed-up by practical skills. Theoretical knowledge serves half 
+                            the purpose in classroom sessions whereas the Institute contemporary model believes in providing classroom as well as practical training sessions. This provide an edge to our students over the others who have not undergone such a model to accommodate in their desired industries. It strengthens the Institute learning experience by clubbing practical skills with the study of concepts from various disciplines.                        </blockquote>
+                        
+                
+                        
+                    </div>
+                    <div class="col-md-6 thumb">
+                        <div class="thumb">
+                            <img src="img/OIP (6).webp" alt="Thumb" style="width: 100%; height: auto; border-radius: 10px;">
+
+                        </div>
+                    </div>
+                </div>
+
+                
+
+                
+                
+            </div>
+        </div>
+    </div>
+
+    <div class="about-area default-padding-bottom">
+        <div class="container">
+            <div class="row">
+                <div class="about-items">
+                    <div class="col-md-12 about-info">
+                        
+                        <blockquote>
+                           The Institute will also focus on “Skill Development Programs” with hands – on training to ensure employability of outgoing students to provide proper training for employability of the youth. The Institute will provide all the opportunities including academic , games and other extra- curricular activities for adequate personality development of the students. Notification 
+                           Vocational Qualification (NVQ) is an autonomous non government organization having credentials from many National level organization.
+                           Classroom teaching, interactive mode teaching will be effectively supplemented through web based sharing of knowledge in such a way that all the students get the benefit of web based learning resource of the Institute as well as from the leading Institutes across the world.
+In order to expand the accessibility, equality, inclusion and qualitative improvement in the Education, through intellectual teaching for utilizing India’s human resource potential to its fullest and to promote the cause of education with integration of industrial training/ internship work to create excellent employment opportunities for the students. Notification Vocational Qualification (NVQ) have an edge in fast emerging field of technical, vocational, management & skill based education. <br><br>
+All of this gives the Notification Vocational Qualification (NVQ) an edge in the conduct of various courses , designing new ones, innovation and redesigning, keeping in mind the changing industrial requirement. <br>
+This teaching will also be integrated with hands –on training in real world-industry, business or any other working environment. The end objective of the programs will be to ensure for employability to the students. The Institute believes in a level playing field for all and has continuing education programs which will provide a chance to the drop out students to get the job or enhancing career in the industry.
+The overall mission & vision of the Institute is to provide quality education supplemented with industrial internship & professional training for holistic development of the students and the nation.
+ 
+                        </blockquote>
+                        
+                
+                        
+                    </div>
+
+                   
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+   
+
+<script>
+  document.getElementById("toggleBtn").addEventListener("click", function(){
+    var moreText = document.getElementById("moreText");
+    if(moreText.style.display === "none"){
+      moreText.style.display = "block";
+      this.textContent = "Show less";
+    } else {
+      moreText.style.display = "none";
+      this.textContent = "Read more";
+    }
+  });
+</script>
+
+
+    <!-- Start Campus Story 
+    ============================================= -->
+    <div class="campus-story-area video-bg-live text-light text-center bg-fixed" style="background-image: url(img/sm1.jpg);">
+       
+        <div class="story-items default-padding shadow dark-hard">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8 col-md-offset-2">
+                        
+                        <div class="content campus- owl- owl-theme">
+                            <div class="item">
+                                <h3>Vision</h3>
+                                <p>
+                                  To be a leading center of excellence in technical education and professional training, empowering students with knowledge, skills, and values that prepare them to excel in a competitive and ever-evolving global environment. We aspire to foster innovation, leadership, and lifelong learning, contributing positively to society and the nation.                              
+                            </div>
+                            <div class="item">
+                                <h3>Mission</h3>
+                                <p>
+                                    Our mission is to provide high-quality technical education and professional training programs that equip students with practical skills and knowledge required by industries and society. We are committed to fostering a supportive learning environment, encouraging innovation, critical thinking, and ethical practices, while nurturing students to become competent, responsible, and visionary professionals.
+                                </p>                              
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Campus Story -->
+
+    <!-- Start Advisor 
+    ============================================= -->
+  
+    <!-- End Advisor -->
+
+    
+
+    <!-- Start Footer 
+    ============================================= -->
+     <footer class="bg-dark text-light">
+        <div class="container">
+            <div class="f-items default-padding">
+                <div class="row">
+                    <!-- Single item -->
+                    <div class="col-md-4 col-sm-6 item equal-height">
+                        <div class="f-item about">
+                            <h4>Follow Us</h4>
+                            <p>
+                                Stay connected with us on social media to get the latest updates, news, and events from our institute. Join our online community and never miss an important announcement.
+                            </p>
+                            <div class="social-icons" >
+                                <a href="" target="_blank"><i class="fab fa-facebook-f" ></i></a>
+                                <a href="" target="_blank"><i class="fab fa-instagram " ></i></a>
+                                <a href="" target="_blank"><i class="fab fa-twitter"></i></a>
+                                <a href="" target="_blank"><i class="fab fa-youtube"></i></a>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-2 col-sm-6 item equal-height">
+                        <div class="f-item link">
+                            <h4>Popular Courses</h4>
+                            <ul>
+                                <li>
+                                    <p>•	Business & Management</p>
+                                </li>
+                                <li>
+                                    <p>•	Technology & Computing</p>
+                                </li>
+                                <li>
+                                    <p>•	Design & Media</p>
+                                </li>
+                                <li>
+                                    <p>•	Healthcare</p>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-2 col-sm-6 item equal-height">
+                        <div class="f-item link">
+                            <h4>Active Links</h4>
+                            <ul>
+                                <li>
+                                    <a href="index.html"><i class="ti-angle-right"></i>Home</a>
+                                </li>
+                                <li>
+                                    <a href="about.html"><i class="ti-angle-right"></i>About</a>
+                                </li>
+                                <li>
+                                    <a href="course.html"><i class="ti-angle-right"></i> Courses</a>
+                                </li>
+                                <li>
+                                    <a href="event.html"><i class="ti-angle-right"></i> Events</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-4 col-sm-6 item equal-height">
+                        <div class="f-item popular-courses">
+                            <h4>Contact Us</h4>
+                            <ul>
+                                <li>
+                                    <p>Email : <span><a href="">ceylon.nvq@gmail.com</a></span></p>
+                                </li>
+                                <li>
+                                    <p>Address : <span>52/1B QUARRY ROAD DEHIWELA SRI LANKA  BRANCH 95 POINTPEDRO ROAD ARIYAKULAM JAFFNA SRI LANKA</span></p>
+                                </li>
+                                <li>
+                                    <p>Phone : <span>0773689517 <b>/</b> 0777421977 <b>/</b> 0117698750</span></p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+                </div>
+            </div>
+        </div>
+        <!-- Start Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="text-center" style="color: azure;">
+                           &copy; <a class="border-bottom">CEYLON INSTITUTE OF TECHNICAL EDUCATION AND TRAINING</a>, 2025. 
+                                    All Rights Reserved.
+                                    
+                               Designed By <i class="fa fa-heart" style="color: rgb(4, 149, 28);" aria-hidden="true"></i> 
+                                    <a href="https://webbuilders.lk" target="_blank">Webbuilders.lk</a>
+                                 </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- End Footer Bottom -->
+    </footer>
+    <!-- End Footer -->
+
+    <!-- jQuery Frameworks
+    ============================================= -->
+    <script src="assets/js/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/equal-height.min.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/jquery.easing.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/modernizr.custom.13711.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/progress-bar.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/count-to.js"></script>
+    <script src="assets/js/YTPlayer.min.js"></script>
+    <script src="assets/js/loopcounter.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/bootsnav.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Educom - Education & LMS Template">
+
+    <!-- ========== Page Title ========== -->
+     <title>CEYLON INSTITUTE OF TECHNICAL EDUCATION AND TRAINING</title>
+
+
+    <!-- ========== Favicon Icon ========== -->
+    <link rel="shortcut icon" href="img/WhatsApp_Image_2025-09-17_at_09.41.21_a9587e89-removebg-preview.png" type="image/x-icon">
+
+    <!-- ========== Start Stylesheet ========== -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/font-awesome.min.css" rel="stylesheet" />
+    <link href="css/flaticon-set.css" rel="stylesheet" />
+    <link href="css/themify-icons.css" rel="stylesheet" />
+    <link href="css/magnific-popup.css" rel="stylesheet" />
+    <link href="css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="css/animate.css" rel="stylesheet" />
+    <link href="css/bootsnav.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet" />
+    <!-- ========== End Stylesheet ========== -->
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="assets/js/html5/html5shiv.min.js"></script>
+      <script src="assets/js/html5/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- ========== Google Fonts ========== -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700,800" rel="stylesheet">
+
+    <style>
+      .logo-section{background-color:aliceblue;padding:20px 0;border-bottom:2px solid #ccc;position:relative;z-index:1000;transition:.3s}
+      .main-logo{max-height:120px;width:auto;transition:.3s}
+      .menu-navbar{background:#fff;border-bottom:2px solid #ccc;position:relative;z-index:999;transition:.3s}
+      .menu-navbar.sticky{position:fixed;top:0;left:0;right:0;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+      .menu-navbar .navbar-nav{float:none;text-align:center;width:100%}
+      .menu-navbar .navbar-nav>li{float:none;display:inline-block}
+      .menu-navbar .navbar-nav>li>a{padding:15px 20px}
+      @media (max-width:768px){
+        .logo-section{display:none}
+        .menu-navbar .navbar-nav{text-align:center;margin:0}
+        .menu-navbar .navbar-nav>li{display:block;width:100%;text-align:center}
+        .menu-navbar .navbar-nav>li>a{padding:10px 15px;display:block;width:100%}
+        .menu-navbar .navbar-header{position:relative;display:flex;align-items:center;justify-content:space-between;width:100%}
+        .menu-navbar .mobile-logo{display:block !important;margin:0;padding:5px 15px}
+        .menu-navbar .navbar-toggle{border:none;background:none;padding:8px 12px;margin-left:auto}
+        .menu-navbar .navbar-toggle .fa-bars{font-size:2rem;color:#000}
+        /* .logo{
+                margin-left: -30%
+        } */
+         .ball {
+        display: none;
+      }
+      .py-5 {
+        display: block ! important;
+      }
+    }
+
+      
+    </style>
+
+    <style>
+  .social-icons {
+    text-align: center; /* footer center align */
+    margin-top: 15px;
+    align-items: center;
+  }
+
+  .social-icons a {
+    font-size: 32px; /* 🔹 icon size big */
+    color: #fff;     /* footer background dark na white icons neat ah theriym */
+    margin: 0 12px;  /* icons gap */
+    text-decoration: none;
+  }
+</style>
+    
+  </head>
+
+  <body>
+
+    <div class="logo-section" id="logo-section">
+      <div class="container"><div class="row"><div class="col-md-12 text-center"><a href="index.html"><img src="img/New Project (6).png" alt="Logo" class="main-logo"></a></div></div></div>
+    </div>
+
+    <nav class="navbar navbar-default menu-navbar" id="menu-navbar">
+      <div class="container">
+        <div class="navbar-header">
+          <a class="navbar-brand mobile-logo" href="index.html" style="display:none;"><img src="img/New Project (6).png" alt="Logo" class="logo" style="max-height:50px;width:auto;"></a>
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-menu" aria-expanded="false" style="border:none;background:none;"><i class="fa fa-bars" style="font-size:2rem;color:#000;"></i></button>
+        </div>
+        <div class="collapse navbar-collapse" id="navbar-menu">
+      <ul class="nav navbar-nav" style="font-weight:600; font-size:larger;">
+        <li><a href="index.html" class="active" style="color: rgb(39, 1, 1);">Home</a></li>
+        <li><a href="about.html" style="color: rgb(39, 1, 1);">About Us</a></li>
+        <li><a href="course.html" style="color: rgb(51, 0, 255);">Courses</a></li>
+        <li><a href="event.html" style="color: rgb(39, 1, 1);">Event</a></li>
+        <li><a href="gallary.html" style="color: rgb(39, 1, 1);">Gallery</a></li>
+        <li><a href="#" style="color: rgb(39, 1, 1);">Student Portal</a></li>
+        <li><a href="contact.html" style="color: rgb(39, 1, 1);">Contact</a></li>
+      </ul>
+    </div>
+      </div>
+    </nav>
+
+    <script>
+      window.addEventListener('scroll', function(){
+        var st = document.body.scrollTop || document.documentElement.scrollTop;
+        var logo = document.getElementById('logo-section');
+        var menu = document.getElementById('menu-navbar');
+        if(st > 100){ if(logo) logo.classList.add('hide'); if(menu) menu.classList.add('sticky'); }
+        else { if(logo) logo.classList.remove('hide'); if(menu) menu.classList.remove('sticky'); }
+      });
+    </script>
+
+    <!-- Start Breadcrumb 
+    ============================================= -->
+    <div class="breadcrumb-area shadow dark bg-fixed text-center text-light" style="background-image: url(img/sm1.jpg);">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12">
+                    <h1>Courses</h1>
+                   
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Breadcrumb -->
+
+    
+
+
+
+    <!-- Start Popular Courses
+    ============================================= -->
+    <div class="popular-courses-area weekly-top-items default-padding bottom-less">
+        <div class="container">
+            <!-- <div class="row">
+                <div class="site-heading text-center">
+                    <div class="col-md-8 col-md-offset-2">
+                        <h2>Popular Courses</h2>
+                        <p>
+                           Discover our most popular courses designed to build practical skills and boost your career. Explore course details and enroll today.  
+                        </p>
+                    </div>
+                </div>
+            </div> -->
+            <div class="row">
+                <div class="top-course-items">
+                    <!-- Single Item -->
+                    <div class="col-md-4 col-sm-6 equal-height">
+                        <div class="item" style=" border-color: #eac004; box-sizing: border-box; border-width: 3px; border-style: solid;">
+                            <div class="thumb">
+                                <img src="img/e15-1000x500.webp" alt="Thumb">
+                                <!-- <div class="overlay">
+                                    <a >
+                                        <img src="img/course1.jpg" alt="Thumb">
+                                    </a>
+                                    <ul>
+                                        <li><i class="fas fa-clock"></i> 04:15:38</li>
+                                        <li><i class="fas fa-list-ul"></i> 32</li>
+                                    </ul>
+                                </div> -->
+                            </div>
+                            <div class="info">
+                                <div class="meta">
+                                    <ul>
+                                        <!-- <li>
+                                            <a >Education</a>
+                                            <a >Tech</a>
+                                        </li> -->
+                                        <li>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                            <span>(1k)</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a >•	Diploma in Early Childhood Education</a>
+                                </h4>
+                                <p>
+                                    Develop skills to nurture young minds and support their growth.                                
+                                 </p>
+                                <div class="footer-meta">
+                                   
+                                </div>
+                                <a class="btn circle btn-theme effect btn-md" href="contact.html">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-md-4 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/OIP (7).webp" alt="Thumb">
+                                <!-- <div class="overlay">
+                                    <a >
+                                        <img src="img/course3.jpg" alt="Thumb">
+                                    </a>
+                                    <ul>
+                                        <li><i class="fas fa-clock"></i> 08:27:00</li>
+                                        <li><i class="fas fa-list-ul"></i> 65</li>
+                                    </ul>
+                                </div> -->
+                            </div>
+                            <div class="info">
+                                <div class="meta">
+                                    <ul>
+                                        <!-- <li>
+                                            <a >Illustration</a>
+                                            <a >Design</a>
+                                        </li> -->
+                                        <li>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <span>(2k)</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a >•	Technology & Computing</a>
+                                </h4>
+                                <p>
+                                    Learn cutting-edge technologies and practical computing skills to excel in today’s digital world.                                
+                                </p>
+                                <div class="footer-meta">
+                                   
+                                </div>
+                                <a class="btn circle btn-theme effect btn-md" href="contact.html">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-md-4 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/Caption-3-scaled.jpg" alt="Thumb">
+                                <!-- <div class="overlay">
+                                    <a >
+                                        <img src="img/course2.jpg" alt="Thumb">
+                                    </a>
+                                    <ul>
+                                        <li><i class="fas fa-clock"></i> 04:15:38</li>
+                                        <li><i class="fas fa-list-ul"></i> 32</li>
+                                    </ul>
+                                </div> -->
+                            </div>
+                            <div class="info">
+                                <div class="meta">
+                                    <ul>
+                                        <!-- <li>
+                                            <a >Science</a>
+                                            <a >Tech</a>
+                                        </li> -->
+                                        <li>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <span>(4.6k)</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a >•	Healthcare</a>
+                                </h4>
+                                <p>
+                                   Gain knowledge and hands-on skills to provide quality care and contribute to the wellbeing of individuals and communities.        
+                                                      </p>
+                                <div class="footer-meta">
+                                    
+                                </div>
+                                <a class="btn circle btn-theme effect btn-md" href="contact.html">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-md-4 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/OIP (8).webp" alt="Thumb">
+                                <!-- <div class="overlay">
+                                    <a >
+                                        <img src="img/course4.jpg" alt="Thumb">
+                                    </a>
+                                    <ul>
+                                        <li><i class="fas fa-clock"></i> 04:15:38</li>
+                                        <li><i class="fas fa-list-ul"></i> 32</li>
+                                    </ul>
+                                </div> -->
+                            </div>
+                            <div class="info">
+                                <div class="meta">
+                                    <ul>
+                                        <!-- <li>
+                                            <a >Education</a>
+                                            <a >Tech</a>
+                                        </li> -->
+                                        <li>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                            <span>(1k)</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a >•	Design & Media</a>
+                                </h4>
+                                <p>
+                                    Develop creativity and technical expertise to design, produce, and innovate in media, fashion, and visual arts. 
+                                                                   </p>
+                                <div class="footer-meta">
+                                   
+                                </div>
+                                <a class="btn circle btn-theme effect btn-md" href="contact.html">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-md-4 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/Business-Management-Facts-1.webp" alt="Thumb">
+                                <!-- <div class="overlay">
+                                    <a >
+                                        <img src="img/course1.jpg" alt="Thumb">
+                                    </a>
+                                    <ul>
+                                        <li><i class="fas fa-clock"></i> 04:15:38</li>
+                                        <li><i class="fas fa-list-ul"></i> 32</li>
+                                    </ul>
+                                </div> -->
+                            </div>
+                            <div class="info">
+                                <div class="meta">
+                                    <ul>
+                                        <!-- <li>
+                                            <a >Education</a>
+                                            <a >Tech</a>
+                                        </li> -->
+                                        <li>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                            <span>(1k)</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a >•	Business & Management</a>
+                                </h4>
+                                <p>
+                                    Build essential skills in management, marketing, and finance to thrive in professional and entrepreneurial careers.                                </p>
+                                <div class="footer-meta">
+                                   
+                                </div>
+                                <a class="btn circle btn-theme effect btn-md" href="contact.html">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Single Item -->
+                    <!-- Single Item -->
+                    
+                    <!-- Single Item -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Popular Courses -->
+
+    <!-- COURSES SECTION -->
+<section style="padding:40px 0;background:#f9f9f9;" class="ball d-none d-md-block">
+  <div style="max-width:1200px;margin:auto;padding:0 20px;">
+    <div class="row text-center" style="margin-bottom:40px;">
+      <h2>Our Courses</h2>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:20px;">
+
+      <!-- Box 1 -->
+      <div style="display:flex;background:#fff;border:1px solid #eee;border-radius:8px;overflow:hidden;">
+        <div style="flex:1;">
+          <img src="img/OIP.jpeg" alt="Business" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div style="flex:1;padding:20px;">
+          <h3 style="color:#0d6efd;margin-top:0;">Business</h3>
+          <ul style="padding-left:18px;color:#555;line-height:1.6;">
+            <li>Diploma in Business Management</li>
+            <li>Diploma in Accounting</li>
+            <li>Diploma in Event Management</li>
+            <li>Diploma in Human Resource Management</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Box 2 -->
+      <div style="display:flex;background:#fff;border:1px solid #eee;border-radius:8px;overflow:hidden;">
+        <div style="flex:1;">
+          <img src="img/OIP (9).webp" alt="Technology" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div style="flex:1;padding:20px;">
+          <h3 style="color:#0d6efd;margin-top:0;">Technology & IT</h3>
+          <ul style="padding-left:18px;color:#555;line-height:1.6;">
+            <li>Diploma in Data Science & Analytics</li>
+            <li>Diploma in Digital Marketing</li>
+            <li>Diploma in Computerized Accounting</li>
+            <li>Diploma in Graphic Design</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Box 3 -->
+      <div style="display:flex;background:#fff;border:1px solid #eee;border-radius:8px;overflow:hidden;">
+        <div style="flex:1;">
+          <img src="img/OIP (1).jpeg" alt="Engineering" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div style="flex:1;padding:20px;">
+          <h3 style="color:#0d6efd;margin-top:0;">Engineering</h3>
+          <ul style="padding-left:18px;color:#555;line-height:1.6;">
+            <li>Mechanical Engineering</li>
+            <li>Civil Engineering</li>
+            <li>Electronics Engineering</li>
+            <li>Architecture</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Box 4 -->
+      <div style="display:flex;background:#fff;border:1px solid #eee;border-radius:8px;overflow:hidden;">
+        <div style="flex:1;">
+          <img src="img/OIP (10).webp" alt="Healthcare" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div style="flex:1;padding:20px;">
+          <h3 style="color:#0d6efd;margin-top:0;">Healthcare</h3>
+          <ul style="padding-left:18px;color:#555;line-height:1.6;">
+            <li>Diploma in Nursing</li>
+            <li>Diploma in Medical Lab Technology</li>
+            <li>Diploma in Optometry</li>
+            <li>Diploma in Food Technology</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Box 5 -->
+      <div style="display:flex;background:#fff;border:1px solid #eee;border-radius:8px;overflow:hidden;">
+        <div style="flex:1;">
+          <img src="img/p07kfndl.jpg" alt="Education" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div style="flex:1;padding:20px;">
+          <h3 style="color:#0d6efd;margin-top:0;">Education</h3>
+          <ul style="padding-left:18px;color:#555;line-height:1.6;">
+            <li>Diploma in Preschool Education</li>
+            <li>Diploma in Early Childhood Education</li>
+            <li>Diploma in Teaching English</li>
+            <li>Arts Teacher Diploma</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Box 6 -->
+      <div style="display:flex;background:#fff;border:1px solid #eee;border-radius:8px;overflow:hidden;">
+        <div style="flex:1;">
+          <img src="img/brainstorm-whit-new-creative-ideas-art-collage-illustration_739548-3934.jpg" alt="Design & Arts" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div style="flex:1;padding:20px;">
+          <h3 style="color:#0d6efd;margin-top:0;">Design & Arts</h3>
+          <ul style="padding-left:18px;color:#555;line-height:1.6;">
+            <li>Diploma in Fashion Design</li>
+            <li>Diploma in Interior Design</li>
+            <li>Diploma in Multimedia</li>
+            <li>Diploma in French</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- COURSES SECTION (Bootstrap Version) -->
+<section class="py-5" style="background:#f9f9f9; display: none;">
+  <div class="container">
+    <div class="row text-center mb-4">
+      <h2>Our Courses</h2>
+    </div>
+
+    <div class="row g-4">
+      
+      <!-- Box 1 -->
+      <div class="col-md-6 col-12">
+        <div class="d-flex flex-column flex-md-row bg-white border rounded overflow-hidden h-100">
+          <div class="flex-shrink-0">
+            <img src="img/OIP (10).webp" alt="Business" class="img-fluid h-100 w-100 object-fit-cover">
+          </div>
+          <br>
+          <div class="p-3 flex-grow-1">
+            <h3 class="text-primary">Business</h3>
+            <ul class="ps-3 text-muted">
+              <li>Diploma in Business Management</li>
+              <li>Diploma in Accounting</li>
+              <li>Diploma in Event Management</li>
+              <li>Diploma in Human Resource Management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+<br>
+      <!-- Box 2 -->
+      <div class="col-md-6 col-12">
+        <div class="d-flex flex-column flex-md-row bg-white border rounded overflow-hidden h-100">
+          <div class="flex-shrink-0">
+            <img src="img/OIP (9).webp" alt="Technology" class="img-fluid h-100 w-100 object-fit-cover">
+          </div>
+          <br>
+          <div class="p-3 flex-grow-1">
+            <h3 class="text-primary">Technology & IT</h3>
+            <ul class="ps-3 text-muted">
+              <li>Diploma in Data Science & Analytics</li>
+              <li>Diploma in Digital Marketing</li>
+              <li>Diploma in Computerized Accounting</li>
+              <li>Diploma in Graphic Design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+<br>
+      <!-- Box 3 -->
+      <div class="col-md-6 col-12">
+        <div class="d-flex flex-column flex-md-row bg-white border rounded overflow-hidden h-100">
+          <div class="flex-shrink-0">
+            <img src="img/OIP (1).jpeg" alt="Engineering" class="img-fluid h-100 w-100 object-fit-cover">
+          </div>
+          <br>
+          <div class="p-3 flex-grow-1">
+            <h3 class="text-primary">Engineering</h3>
+            <ul class="ps-3 text-muted">
+              <li>Mechanical Engineering</li>
+              <li>Civil Engineering</li>
+              <li>Electronics Engineering</li>
+              <li>Architecture</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+<br>
+      <!-- Box 4 -->
+      <div class="col-md-6 col-12">
+        <div class="d-flex flex-column flex-md-row bg-white border rounded overflow-hidden h-100">
+          <div class="flex-shrink-0">
+            <img src="img/contact.jpg" alt="Healthcare" class="img-fluid h-100 w-100 object-fit-cover">
+          </div>
+          <br>
+          <div class="p-3 flex-grow-1">
+            <h3 class="text-primary">Healthcare</h3>
+            <ul class="ps-3 text-muted">
+              <li>Diploma in Nursing</li>
+              <li>Diploma in Medical Lab Technology</li>
+              <li>Diploma in Optometry</li>
+              <li>Diploma in Food Technology</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+<br>
+      <!-- Remaining boxes add same pola -->
+
+      <div class="col-md-6 col-12">
+        <div class="d-flex flex-column flex-md-row bg-white border rounded overflow-hidden h-100">
+          <div class="flex-shrink-0">
+            <img src="img/p07kfndl.jpg" alt="Education" class="img-fluid h-100 w-100 object-fit-cover">
+          </div>
+          <br>
+          <div class="p-3 flex-grow-1">
+            <h3 class="text-primary">Education</h3>
+            <ul class="ps-3 text-muted">
+            <li>Diploma in Preschool Education</li>
+            <li>Diploma in Early Childhood Education</li>
+            <li>Diploma in Teaching English</li>
+            <li>Arts Teacher Diploma</li>
+          </ul>
+        </div>
+      </div>
+<br>
+      <!-- Box 6 -->
+      <div class="col-md-6 col-12">
+        <div class="d-flex flex-column flex-md-row bg-white border rounded overflow-hidden h-100">
+          <div class="flex-shrink-0">
+            <img src="img/brainstorm-whit-new-creative-ideas-art-collage-illustration_739548-3934.jpg" alt="Design & Arts" class="img-fluid h-100 w-100 object-fit-cover">
+          </div>
+          <br>
+          <div class="p-3 flex-grow-1">
+            <h3 class="text-primary">Design & Arts</h3>
+            <ul class="ps-3 text-muted">
+            <li>Diploma in Fashion Design</li>
+            <li>Diploma in Interior Design</li>
+            <li>Diploma in Multimedia</li>
+            <li>Diploma in French</li>
+          </ul>
+        </div>
+      </div>
+<br>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Start Footer 
+    ============================================= -->
+     <footer class="bg-dark text-light">
+        <div class="container">
+            <div class="f-items default-padding">
+                <div class="row">
+                    <!-- Single item -->
+                    <div class="col-md-4 col-sm-6 item equal-height">
+                        <div class="f-item about">
+                            <h4>Follow Us</h4>
+                            <p>
+                                Stay connected with us on social media to get the latest updates, news, and events from our institute. Join our online community and never miss an important announcement.
+                            </p>
+                            <div class="social-icons">
+                                <a href="" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                <a href="" target="_blank"><i class="fab fa-instagram " ></i></a>
+                                <a href="" target="_blank"><i class="fab fa-twitter"></i></a>
+                                <a href="" target="_blank"><i class="fab fa-youtube"></i></a>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-2 col-sm-6 item equal-height">
+                        <div class="f-item link">
+                            <h4>Popular Courses</h4>
+                            <ul>
+                                <li>
+                                    <p>•	Business & Management</p>
+                                </li>
+                                <li>
+                                    <p>•	Technology & Computing</p>
+                                </li>
+                                <li>
+                                    <p>•	Design & Media</p>
+                                </li>
+                                <li>
+                                    <p>•	Healthcare</p>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-2 col-sm-6 item equal-height">
+                        <div class="f-item link">
+                            <h4>Active Links</h4>
+                            <ul>
+                                <li>
+                                    <a href="index.html"><i class="ti-angle-right"></i>Home</a>
+                                </li>
+                                <li>
+                                    <a href="about.html"><i class="ti-angle-right"></i>About</a>
+                                </li>
+                                <li>
+                                    <a href="course.html"><i class="ti-angle-right"></i> Courses</a>
+                                </li>
+                                <li>
+                                    <a href="event.html"><i class="ti-angle-right"></i> Events</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-4 col-sm-6 item equal-height">
+                        <div class="f-item popular-courses">
+                            <h4>Contact Us</h4>
+                            <ul>
+                                <li>
+                                   <p>Email : <span><a href="">ceylon.nvq@gmail.com</a></span></p>
+                                </li>
+                                <li>
+                                    <p>Address : <span>52/1B QUARRY ROAD DEHIWELA SRI LANKA  BRANCH 95 POINTPEDRO ROAD ARIYAKULAM JAFFNA SRI LANKA</span></p>
+                                </li>
+                                <li>
+                                    <p>Phone : <span>0773689517 <b>/</b> 0777421977 <b>/</b> 0117698750</span></p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+                </div>
+            </div>
+        </div>
+        <!-- Start Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="text-center" style="color: azure;">
+                           &copy; <a class="border-bottom">CEYLON INSTITUTE OF TECHNICAL EDUCATION AND TRAINING</a>, 2025. 
+                                    All Rights Reserved.
+                                    
+                               Designed By <i class="fa fa-heart" style="color: rgb(4, 149, 28);" aria-hidden="true"></i> 
+                                    <a href="https://webbuilders.lk" target="_blank">Webbuilders.lk</a>
+                                 </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- End Footer Bottom -->
+    </footer>
+    <!-- End Footer -->
+
+    <!-- jQuery Frameworks
+    ============================================= -->
+    <script src="assets/js/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/equal-height.min.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/jquery.easing.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/modernizr.custom.13711.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/progress-bar.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/count-to.js"></script>
+    <script src="assets/js/YTPlayer.min.js"></script>
+    <script src="assets/js/loopcounter.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/bootsnav.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

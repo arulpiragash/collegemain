@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Educom - Education & LMS Template">
+
+    <!-- ========== Page Title ========== -->
+     <title>CEYLON INSTITUTE OF TECHNICAL EDUCATION AND TRAINING</title>
+
+
+    <!-- ========== Favicon Icon ========== -->
+    <link rel="shortcut icon" href="img/WhatsApp_Image_2025-09-17_at_09.41.21_a9587e89-removebg-preview.png" type="image/x-icon">
+
+    <!-- ========== Start Stylesheet ========== -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/font-awesome.min.css" rel="stylesheet" />
+    <link href="css/flaticon-set.css" rel="stylesheet" />
+    <link href="css/themify-icons.css" rel="stylesheet" />
+    <link href="css/magnific-popup.css" rel="stylesheet" />
+    <link href="css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="css/animate.css" rel="stylesheet" />
+    <link href="css/bootsnav.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet" />
+    <!-- ========== End Stylesheet ========== -->
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="assets/js/html5/html5shiv.min.js"></script>
+      <script src="assets/js/html5/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- ========== Google Fonts ========== -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700,800" rel="stylesheet">
+
+    <style>
+      .logo-section{background-color:aliceblue;padding:20px 0;border-bottom:2px solid #ccc;position:relative;z-index:1000;transition:.3s}
+      .main-logo{max-height:120px;width:auto;transition:.3s}
+      .menu-navbar{background:#fff;border-bottom:2px solid #ccc;position:relative;z-index:999;transition:.3s}
+      .menu-navbar.sticky{position:fixed;top:0;left:0;right:0;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+      .menu-navbar .navbar-nav{float:none;text-align:center;width:100%}
+      .menu-navbar .navbar-nav>li{float:none;display:inline-block}
+      .menu-navbar .navbar-nav>li>a{padding:15px 20px}
+      @media (max-width:768px){
+        .logo-section{display:none}
+        .menu-navbar .navbar-nav{text-align:center;margin:0}
+        .menu-navbar .navbar-nav>li{display:block;width:100%;text-align:center}
+        .menu-navbar .navbar-nav>li>a{padding:10px 15px;display:block;width:100%}
+        .menu-navbar .navbar-header{position:relative;display:flex;align-items:center;justify-content:space-between;width:100%}
+        .menu-navbar .mobile-logo{display:block !important;margin:0;padding:5px 15px}
+        .menu-navbar .navbar-toggle{border:none;background:none;padding:8px 12px;margin-left:auto}
+        .menu-navbar .navbar-toggle .fa-bars{font-size:2rem;color:#000}
+        /* .logo{
+                margin-left: -30%
+        } */
+      }
+    </style>
+
+    <style>
+  .social-icons {
+    text-align: center; /* footer center align */
+    margin-top: 15px;
+    align-items: center;
+  }
+
+  .social-icons a {
+    font-size: 32px; /* 🔹 icon size big */
+    color: #fff;     /* footer background dark na white icons neat ah theriym */
+    margin: 0 12px;  /* icons gap */
+    text-decoration: none;
+  }
+</style>
+
+  </head>
+  <body>
+
+    <div class="logo-section" id="logo-section"><div class="container"><div class="row"><div class="col-md-12 text-center"><a href="index.html"><img src="img/New Project (6).png" alt="Logo" class="main-logo"></a></div></div></div></div>
+
+    <nav class="navbar navbar-default menu-navbar" id="menu-navbar">
+      <div class="container">
+        <div class="navbar-header">
+          <a class="navbar-brand mobile-logo" href="index.html" style="display:none;"><img src="img/New Project (6).png" alt="Logo" class="logo" style="max-height:50px;width:auto;"></a>
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-menu" aria-expanded="false" style="border:none;background:none;"><i class="fa fa-bars" style="font-size:2rem;color:#000;"></i></button>
+        </div>
+        <div class="collapse navbar-collapse" id="navbar-menu">
+      <ul class="nav navbar-nav" style="font-weight:600; font-size:larger;">
+        <li><a href="index.html" class="active" style="color: rgb(39, 1, 1);">Home</a></li>
+        <li><a href="about.html" style="color: rgb(39, 1, 1);">About Us</a></li>
+        <li><a href="course.html" style="color: rgb(39, 1, 1);">Courses</a></li>
+        <li><a href="event.html" style="color: rgb(51, 0, 255);">Event</a></li>
+        <li><a href="gallary.html" style="color: rgb(39, 1, 1);">Gallery</a></li>
+        <li><a href="#" style="color: rgb(39, 1, 1);">Student Portal</a></li>
+        <li><a href="contact.html" style="color: rgb(39, 1, 1);">Contact</a></li>
+      </ul>
+    </div>
+      </div>
+    </nav>
+
+    <script>
+      window.addEventListener('scroll', function(){
+        var st = document.body.scrollTop || document.documentElement.scrollTop;
+        var logo = document.getElementById('logo-section');
+        var menu = document.getElementById('menu-navbar');
+        if(st > 100){ if(logo) logo.classList.add('hide'); if(menu) menu.classList.add('sticky'); }
+        else { if(logo) logo.classList.remove('hide'); if(menu) menu.classList.remove('sticky'); }
+      });
+    </script>
+
+    <!-- Start Breadcrumb 
+    ============================================= -->
+    <div class="breadcrumb-area shadow dark bg-fixed text-center text-light" style="background-image: url(img/royal22.jpg);">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12">
+                    <h1>Latest Event</h1>
+                   
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Breadcrumb -->
+
+    <!-- Start Event 
+    ============================================= -->
+    <div class="event-area default-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="event-items">
+                        <!-- Single Item -->
+                        <div class="item">
+                            <div class="col-md-5 thumb" style="background-image: url(img/event1.jpeg);"></div>
+                            <div class="col-md-7 info">
+                                <div class="info-box">
+                                    <div class="date">
+                                        <strong>16</strong> Apr, 2024
+                                    </div>
+                                    <div class="content">
+                                        <h4>
+                                            <a >Festival Events</a>
+                                        </h4>
+                                        <!-- <ul>
+                                            <li><i class="fas fa-clock"></i> 8:00 - 16:00</li>
+                                            <li><i class="fas fa-map-marked-alt"></i> California, TX 70240</li>
+                                        </ul> -->
+                                        <p>
+                                            Our institute celebrates cultural and festival events with great enthusiasm, creating a joyful atmosphere for students. These events promote unity, teamwork, and appreciation of traditions while giving students opportunities to showcase their talents and creativity.  
+                                                                              </p>
+                                        <div class="bottom">
+                                           
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Single Item -->
+                        <!-- Single Item -->
+                        <div class="item">
+                            <div class="col-md-5 thumb" style="background-image: url(img/event2.jpeg);"></div>
+                            <div class="col-md-7 info">
+                                <div class="info-box">
+                                    <div class="date">
+                                        <strong>08</strong> Jul, 2024
+                                    </div>
+                                    <div class="content">
+                                        <h4>
+                                            <a >Colleges United Nations</a>
+                                        </h4>
+                                        <!-- <ul>
+                                            <li><i class="fas fa-clock"></i> 10:00 - 14:00</li>
+                                            <li><i class="fas fa-map-marked-alt"></i> California, TX 70240</li>
+                                        </ul> -->
+                                        <p>
+                                             The Colleges United Nations program encourages students to engage in global issues, diplomacy, and leadership. It helps them develop debating, problem-solving, and negotiation skills while understanding the importance of peace, unity, and cooperation among nations.                                        </p>
+                                        <div class="bottom">
+                                           
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Single Item -->
+                        <!-- Single Item -->
+                        <div class="item">
+                            <div class="col-md-5 thumb" style="background-image: url(img/event3.jpg);"></div>
+                            <div class="col-md-7 info">
+                                <div class="info-box">
+                                    <div class="date">
+                                        <strong>19</strong> Aug, 2024
+                                    </div>
+                                    <div class="content">
+                                        <h4>
+                                            <a >International Cultural Event</a>
+                                        </h4>
+                                        <!-- <ul>
+                                            <li><i class="fas fa-clock"></i> 11:00 - 19:00</li>
+                                            <li><i class="fas fa-map-marked-alt"></i> California, TX 70240</li>
+                                        </ul> -->
+                                        <p>
+                                            Our International Cultural Event celebrates diversity by bringing together students from different countries. It provides a platform to share traditions, music, dance, and cuisine, fostering global understanding, respect, and lifelong friendships.                                        </p>
+                                        <div class="bottom">
+                                          
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- End Single Item -->
+                        
+                    </div>
+                </div>
+                <div class="more-btn col-md-12 text-center">
+                    <a href="contact.html" class="btn btn-theme effect btn-md">Contact Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Event -->
+
+    <!-- Start Footer 
+    ============================================= -->
+     <footer class="bg-dark text-light">
+        <div class="container">
+            <div class="f-items default-padding">
+                <div class="row">
+                    <!-- Single item -->
+                    <div class="col-md-4 col-sm-6 item equal-height">
+                        <div class="f-item about">
+                            <h4>Follow Us</h4>
+                            <p>
+                                Stay connected with us on social media to get the latest updates, news, and events from our institute. Join our online community and never miss an important announcement.
+                            </p>
+                            <div class="social-icons">
+                                <a href="" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                <a href="" target="_blank"><i class="fab fa-instagram " ></i></a>
+                                <a href="" target="_blank"><i class="fab fa-twitter"></i></a>
+                                <a href="" target="_blank"><i class="fab fa-youtube"></i></a>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-2 col-sm-6 item equal-height">
+                        <div class="f-item link">
+                            <h4>Popular Courses</h4>
+                            <ul>
+                                <li>
+                                    <p>•	Business & Management</p>
+                                </li>
+                                <li>
+                                    <p>•	Technology & Computing</p>
+                                </li>
+                                <li>
+                                    <p>•	Design & Media</p>
+                                </li>
+                                <li>
+                                    <p>•	Healthcare</p>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-2 col-sm-6 item equal-height">
+                        <div class="f-item link">
+                            <h4>Active Links</h4>
+                            <ul>
+                                <li>
+                                    <a href="index.html"><i class="ti-angle-right"></i>Home</a>
+                                </li>
+                                <li>
+                                    <a href="about.html"><i class="ti-angle-right"></i>About</a>
+                                </li>
+                                <li>
+                                    <a href="course.html"><i class="ti-angle-right"></i> Courses</a>
+                                </li>
+                                <li>
+                                    <a href="event.html"><i class="ti-angle-right"></i> Events</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-4 col-sm-6 item equal-height">
+                        <div class="f-item popular-courses">
+                            <h4>Contact Us</h4>
+                            <ul>
+                                <li>
+                                    <p>Email : <span><a href="">ceylon.nvq@gmail.com</a></span></p>
+                                </li>
+                                <li>
+                                    <p>Address : <span>52/1B QUARRY ROAD DEHIWELA SRI LANKA  BRANCH 95 POINTPEDRO ROAD ARIYAKULAM JAFFNA SRI LANKA</span></p>
+                                </li>
+                                <li>
+                                    <p>Phone : <span>0773689517 <b>/</b> 0777421977 <b>/</b> 0117698750</span></p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+                </div>
+            </div>
+        </div>
+        <!-- Start Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="text-center" style="color: azure;">
+                           &copy; <a class="border-bottom">CEYLON INSTITUTE OF TECHNICAL EDUCATION AND TRAINING</a>, 2025. 
+                                    All Rights Reserved.
+                                    
+                               Designed By <i class="fa fa-heart" style="color: rgb(4, 149, 28);" aria-hidden="true"></i> 
+                                    <a href="https://webbuilders.lk" target="_blank">Webbuilders.lk</a>
+                                 </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- End Footer Bottom -->
+    </footer>
+    <!-- End Footer -->
+
+    <!-- jQuery Frameworks
+    ============================================= -->
+    <script src="assets/js/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/equal-height.min.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/jquery.easing.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/modernizr.custom.13711.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/progress-bar.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/count-to.js"></script>
+    <script src="assets/js/YTPlayer.min.js"></script>
+    <script src="assets/js/loopcounter.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/bootsnav.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

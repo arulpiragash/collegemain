@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>CEYLON INSTITUTE OF TECHNICAL EDUCATION AND TRAINING</title>
+
+    <link rel="shortcut icon" href="img/WhatsApp_Image_2025-09-17_at_09.41.21_a9587e89-removebg-preview.png" type="image/x-icon">
+
+    <!-- Stylesheets -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/font-awesome.min.css" rel="stylesheet" />
+    <link href="css/flaticon-set.css" rel="stylesheet" />
+    <link href="css/themify-icons.css" rel="stylesheet" />
+    <link href="css/magnific-popup.css" rel="stylesheet" />
+    <link href="css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="css/animate.css" rel="stylesheet" />
+    <link href="css/bootsnav.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800" rel="stylesheet">
+
+     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        @media (max-width: 768px) {
+            .navbar-header {
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                position: relative;
+            }
+            .container-fluid {
+                padding: 0 15px;
+            }
+
+            .navbar-toggle {
+                position: absolute;
+                right: 8px;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+
+            .navbar-brand {
+                text-align: center;
+            }
+
+            .navbar-brand h1 {
+                font-size: 24px;
+                margin: 0;
+            }
+
+            .container,
+            .row,
+            .col-sm-6,
+            .col-xs-12 {
+                padding-left: 15px !important;
+                padding-right: 15px !important;
+            }
+
+            .features .item,
+            .about-area .about-info,
+            .about-area .thumb,
+            .popular-courses-area .item,
+            .event-area .item {
+                margin-bottom: 30px;
+            }
+
+            .social-icons a {
+                font-size: 20px;
+                margin: 0 8px;
+            }
+
+            footer .f-item {
+                text-align: center;
+            }
+
+            .footer-bottom .link {
+                text-align: center;
+            }
+            .logo{
+                margin-left: -30%
+        }
+        }
+
+        .navbar-header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .navbar-toggle {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+/* Thishan's change Styles */
+        .navbar {
+    margin-bottom: 0px !important;
+}
+
+
+       /* Logo Section Styles */
+    .logo-section {
+      background-color: aliceblue;
+      padding: 20px 0;
+      border-bottom: 2px solid #ccc;
+      transition: all 0.3s ease;
+      position: relative;
+      z-index: 1000;
+    }
+
+    .main-logo {
+      max-height: 120px;
+      width: auto;
+      transition: all 0.3s ease;
+    }
+
+    /* Menu Navbar Styles */
+    .menu-navbar {
+      background-color: white;
+      border-bottom: 2px solid #ccc;
+      transition: all 0.3s ease;
+      position: relative;
+      z-index: 999;
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .menu-navbar.sticky {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Center the menu items */
+    .menu-navbar .navbar-nav {
+      float: none;
+      text-align: center;
+      width: 100%;
+    }
+
+    .menu-navbar .navbar-nav > li {
+      float: none;
+      display: inline-block;
+    }
+
+    .menu-navbar .navbar-nav > li > a {
+      padding: 15px 20px;
+    }
+
+    /* Mobile responsive for centered menu */
+    @media (max-width: 768px) {
+      /* Hide logo section on mobile */
+      .logo-section {
+        display: none;
+      }
+      
+      .menu-navbar .navbar-nav {
+        text-align: center;
+        margin: 0;
+      }
+      
+      .menu-navbar .navbar-nav > li {
+        display: block;
+        width: 100%;
+        text-align: center;
+      }
+      
+      .menu-navbar .navbar-nav > li > a {
+        padding: 10px 15px;
+        display: block;
+        width: 100%;
+      }
+      
+      /* Mobile navbar layout - like student.html */
+      .menu-navbar .navbar-header {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+      }
+      
+      .menu-navbar .mobile-logo {
+        display: block !important;
+        margin: 0;
+        padding: 5px 15px;
+      }
+      
+      .menu-navbar .navbar-toggle {
+        border: none;
+        background: none;
+        padding: 8px 12px;
+        transition: all 0.3s ease;
+        margin-left: auto;
+      }
+      
+      .menu-navbar .navbar-toggle:hover,
+      .menu-navbar .navbar-toggle:focus {
+        background-color: rgba(0,0,0,0.1);
+        outline: none;
+      }
+      
+      .menu-navbar .navbar-toggle .fa-bars {
+        font-size: 2rem;
+        color: #000;
+        transition: color 0.3s ease;
+      }
+      
+      .menu-navbar .navbar-toggle:hover .fa-bars {
+        color: #333;
+      }
+    }
+
+    /* Logo section hide on scroll */
+    .logo-section.hide {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-100%);
+    }
+
+        
+
+        @media (max-width: 575.98px) {
+            .d-flex {
+                flex-direction: column !important;
+                align-items: center !important;
+                display: none;
+            }
+            .navbar-brand{
+                display: none;
+            }
+        }
+    </style>
+
+    <style>
+  .social-icons {
+    text-align: center; /* footer center align */
+    margin-top: 15px;
+    align-items: center;
+  }
+
+  .social-icons a {
+    font-size: 32px; /* 🔹 icon size big */
+    color: #fff;     /* footer background dark na white icons neat ah theriym */
+    margin: 0 12px;  /* icons gap */
+    text-decoration: none;
+  }
+</style>
+</head>
+
+
+
+
+<body>
+     <!-- Logo Section -->
+<div class="logo-section" id="logo-section">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <a href="index.html">
+          <img src="img/New Project (6).png" alt="Logo" class="main-logo">
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Navbar Menu Section -->
+<nav class="navbar navbar-default navbar-fixed-top menu-navbar" id="menu-navbar">
+  <div class="container">
+    <!-- Navbar Header -->
+    <div class="navbar-header">
+      <!-- Toggle Button (Right side) -->
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-menu"
+              aria-expanded="false" style="border:none; background:none;">
+        <i class="fa fa-bars" style="font-size: 2rem; color:#000;"></i>
+      </button>
+      
+      <!-- Logo for mobile -->
+      <a class="navbar-brand mobile-logo" href="index.html" style="display: none;">
+        <img src="img/New Project (6).png" alt="Logo" class="logo" style="max-height:50px; width:auto;">
+      </a>
+    </div>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="navbar-menu">
+      <ul class="nav navbar-nav" style="font-weight:600; font-size:larger;">
+        <li><a href="index.html" class="active" style="color: rgb(51, 0, 255);">Home</a></li>
+        <li><a href="about.html" style="color: rgb(39, 1, 1);">About Us</a></li>
+        <li><a href="course.html" style="color: rgb(39, 1, 1);">Courses</a></li>
+        <li><a href="event.html" style="color: rgb(39, 1, 1);">Event</a></li>
+        <li><a href="gallary.html" style="color: rgb(39, 1, 1);">Gallery</a></li>
+        <li><a href="#" style="color: rgb(39, 1, 1);">Student Portal</a></li>
+        <li><a href="contact.html" style="color: rgb(39, 1, 1);">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+
+
+    <!-- Start Banner 
+    ============================================= -->
+    <div class="banner-area">
+        <div id="bootcarousel" class="carousel text-light text-dark slide animate_text" data-ride="carousel">
+
+            <!-- Wrapper for slides -->
+            <div class="carousel-inner carousel-zoom">
+                <div class="item active bg-cover" style="background-image: url(img/me.jpg);">
+                    <div class="box-table">
+                        <div class="box-cell shadow dark">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-md-8">
+                                        <div class="content">
+                                            
+                                            <h2 data-animation="animated slideInDown">Learn from us and Accelerate
+                                                <strong>Your Bright Future.</strong>
+                                            </h2>
+                                            <p data-animation="animated slideInLeft">
+                                                Welcome to the Ceylon Institute of Technical Education and Training, where quality education meets practical skills. Explore our courses, programs, and resources designed to empower students and shape successful careers.
+                                            </p>
+                                            <br>
+                                            <a data-animation="animated slideInUp" class="btn btn-theme effect btn-md"
+                                                href="contact.html">Contact Now</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item bg-cover" style="background-image: url(img/17.jpg);">
+                    <div class="box-table">
+                        <div class="box-cell shadow dark">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-md-8">
+                                        <div class="content">
+                                            
+                                            <h2 data-animation="animated slideInDown">Learn from us and Accelerate
+                                                <strong>Your Bright Future.</strong>
+                                            </h2>
+                                            <p data-animation="animated slideInLeft">
+                                                Welcome to the Ceylon Institute of Technical Education and Training, where quality education meets practical skills. Explore our courses, programs, and resources designed to empower students and shape successful careers.
+                                            </p>
+                                            <br>
+                                            <a data-animation="animated slideInUp" class="btn btn-theme effect btn-md"
+                                                href="contact.html">Contact Now</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- End Wrapper for slides -->
+
+            <!-- Left and right controls -->
+            <a class="left carousel-control shadow" href="#bootcarousel" data-slide="prev">
+                <i class="fa fa-angle-left"></i>
+                <span class="sr-only">Previous</span>
+            </a>
+            <a class="right carousel-control shadow" href="#bootcarousel" data-slide="next">
+                <i class="fa fa-angle-right"></i>
+                <span class="sr-only">Next</span>
+            </a>
+        </div>
+    </div>
+    <!-- End Banner -->
+
+    <!-- Start Features 
+    ============================================= -->
+    <div class="features-area default-padding bottom-less">
+        <div class="container">
+            <div class="row">
+                <div class="features">
+                    <div class="equal-height col-md-3 col-sm-6">
+                        <div class="item mariner">
+                            <a>
+                                <div class="icon">
+                                    <i class="fas fa-book-open"></i>
+                                </div>
+                                <div class="info">
+                                    <h4>Expert faculty</h4>
+                                    <p>
+                                        Learn from highly qualified instructors who provide in-depth knowledge and practical guidance.
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="equal-height col-md-3 col-sm-6">
+                        <div class="item brilliantrose">
+                            <a>
+                                <div class="icon">
+                                    <i class="fas fa-user-graduate"></i>
+                                </div>
+                                <div class="info">
+                                    <h4>Best Teachers</h4>
+                                    <p>
+                                        Our dedicated teachers focus on personalized learning to help every student achieve their potential.
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="equal-height col-md-3 col-sm-6">
+                        <div class="item casablanca">
+                            <a>
+                                <div class="icon">
+                                    <i class="fas fa-file-alt"></i>
+                                </div>
+                                <div class="info">
+                                    <h4>Online Courses</h4>
+                                    <p>
+                                        Access flexible and interactive courses anytime, anywhere, designed to fit your busy schedule.
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="equal-height col-md-3 col-sm-6">
+                        <div class="item malachite">
+                            <a>
+                                <div class="icon">
+                                    <i class="fas fa-gift"></i>
+                                </div>
+                                <div class="info">
+                                    <h4>Scholarship</h4>
+                                    <p>
+                                        We offer scholarships to deserving students to support and encourage their educational journey.
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Features -->
+
+    <!-- Start About 
+    ============================================= -->
+    <div class="about-area default-padding">
+        <div class="container">
+            <div class="row">
+                <div class="about-items">
+                    <div class="col-md-6 about-info">
+                        <h2>Welcome to NVQ</h2>
+                        <blockquote>
+                             Notification Vocational Qualification (NVQ) is career oriented education center that provide various kinds of training courses for vocational period. Under the supervision of expert faculties, students not only learn the best skills, but also feel confident about their job placements. We are aimed to create opportunities for students in the fields of Skill based vocational jobs. We believe in parting and spreading knowledge instead of teaching only. It is due to this spirit only that we are growing in our field.                                               </blockquote>
+                        
+                    </div>
+                    <div class="col-md-6 thumb">
+                    <img src="img/OIP (2).webp" alt="" style="border-radius: 10px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End About -->
+
+    <!-- Start Popular Courses
+    ============================================= -->
+ <div class="popular-courses-area weekly-top-items default-padding bottom-less">
+        <div class="container">
+            <div class="row">
+                <div class="site-heading text-center">
+                    <div class="col-md-8 col-md-offset-2">
+                        <h2>Our Courses</h2>
+                        <p>
+                           Discover our most popular courses designed to build practical skills and boost your career. Explore course details and enroll today.  
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="top-course-items">
+                    <!-- Single Item -->
+                    <div class="col-md-4 col-sm-6 equal-height">
+                        <div class="item" style=" border-color: #eac004; box-sizing: border-box; border-width: 3px; border-style: solid;">
+                            <div class="thumb">
+                                <img src="img/e15-1000x500.webp" alt="Thumb">
+                                <!-- <div class="overlay">
+                                    <a >
+                                        <img src="img/course1.jpg" alt="Thumb">
+                                    </a>
+                                    <ul>
+                                        <li><i class="fas fa-clock"></i> 04:15:38</li>
+                                        <li><i class="fas fa-list-ul"></i> 32</li>
+                                    </ul>
+                                </div> -->
+                            </div>
+                            <div class="info">
+                                <div class="meta">
+                                    <ul>
+                                        <!-- <li>
+                                            <a >Education</a>
+                                            <a >Tech</a>
+                                        </li> -->
+                                        <li>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                            <span>(1k)</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a >•	Diploma in Early Childhood Education</a>
+                                </h4>
+                                <p>
+                                    Develop skills to nurture young minds and support their growth.                                
+                                 </p>
+                                <div class="footer-meta">
+                                   
+                                </div>
+                                <a class="btn circle btn-theme effect btn-md" href="contact.html">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-md-4 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/OIP (7).webp" alt="Thumb">
+                                <!-- <div class="overlay">
+                                    <a >
+                                        <img src="img/course3.jpg" alt="Thumb">
+                                    </a>
+                                    <ul>
+                                        <li><i class="fas fa-clock"></i> 08:27:00</li>
+                                        <li><i class="fas fa-list-ul"></i> 65</li>
+                                    </ul>
+                                </div> -->
+                            </div>
+                            <div class="info">
+                                <div class="meta">
+                                    <ul>
+                                        <!-- <li>
+                                            <a >Illustration</a>
+                                            <a >Design</a>
+                                        </li> -->
+                                        <li>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <span>(2k)</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a >•	Technology & Computing</a>
+                                </h4>
+                                <p>
+                                    Learn cutting-edge technologies and practical computing skills to excel in today’s digital world.                                
+                                </p>
+                                <div class="footer-meta">
+                                   
+                                </div>
+                                <a class="btn circle btn-theme effect btn-md" href="contact.html">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-md-4 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/Caption-3-scaled.jpg" alt="Thumb">
+                                <!-- <div class="overlay">
+                                    <a >
+                                        <img src="img/course2.jpg" alt="Thumb">
+                                    </a>
+                                    <ul>
+                                        <li><i class="fas fa-clock"></i> 04:15:38</li>
+                                        <li><i class="fas fa-list-ul"></i> 32</li>
+                                    </ul>
+                                </div> -->
+                            </div>
+                            <div class="info">
+                                <div class="meta">
+                                    <ul>
+                                        <!-- <li>
+                                            <a >Science</a>
+                                            <a >Tech</a>
+                                        </li> -->
+                                        <li>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <span>(4.6k)</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a >•	Healthcare</a>
+                                </h4>
+                                <p>
+                                   Gain knowledge and hands-on skills to provide quality care and contribute to the wellbeing of individuals and communities.        
+                                                      </p>
+                                <div class="footer-meta">
+                                    
+                                </div>
+                                <a class="btn circle btn-theme effect btn-md" href="contact.html">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-md-4 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/OIP (8).webp" alt="Thumb">
+                                <!-- <div class="overlay">
+                                    <a >
+                                        <img src="img/course4.jpg" alt="Thumb">
+                                    </a>
+                                    <ul>
+                                        <li><i class="fas fa-clock"></i> 04:15:38</li>
+                                        <li><i class="fas fa-list-ul"></i> 32</li>
+                                    </ul>
+                                </div> -->
+                            </div>
+                            <div class="info">
+                                <div class="meta">
+                                    <ul>
+                                        <!-- <li>
+                                            <a >Education</a>
+                                            <a >Tech</a>
+                                        </li> -->
+                                        <li>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                            <span>(1k)</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a >•	Design & Media</a>
+                                </h4>
+                                <p>
+                                    Develop creativity and technical expertise to design, produce, and innovate in media, fashion, and visual arts. 
+                                                                   </p>
+                                <div class="footer-meta">
+                                   
+                                </div>
+                                <a class="btn circle btn-theme effect btn-md" href="contact.html">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-md-4 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/Business-Management-Facts-1.webp" alt="Thumb">
+                                <!-- <div class="overlay">
+                                    <a >
+                                        <img src="img/course1.jpg" alt="Thumb">
+                                    </a>
+                                    <ul>
+                                        <li><i class="fas fa-clock"></i> 04:15:38</li>
+                                        <li><i class="fas fa-list-ul"></i> 32</li>
+                                    </ul>
+                                </div> -->
+                            </div>
+                            <div class="info">
+                                <div class="meta">
+                                    <ul>
+                                        <!-- <li>
+                                            <a >Education</a>
+                                            <a >Tech</a>
+                                        </li> -->
+                                        <li>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                            <span>(1k)</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a >•	Business & Management</a>
+                                </h4>
+                                <p>
+                                    Build essential skills in management, marketing, and finance to thrive in professional and entrepreneurial careers.                                </p>
+                                <div class="footer-meta">
+                                   
+                                </div>
+                                <a class="btn circle btn-theme effect btn-md" href="contact.html">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Single Item -->
+                    <!-- Single Item -->
+                    
+                    <!-- Single Item -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Popular Courses -->
+
+    <!-- Start Campus Story 
+    ============================================= -->
+   <div class="campus-story-area video-bg-live text-light text-center bg-fixed" style="background-image: url(img/sm1.jpg);">
+       
+        <div class="story-items default-padding shadow dark-hard">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8 col-md-offset-2">
+                        
+                        <div class="content campus- owl- owl-theme">
+                            <div class="item">
+                                <h3>Vision</h3>
+                                <p>
+                                  To be a leading center of excellence in technical education and professional training, empowering students with knowledge, skills, and values that prepare them to excel in a competitive and ever-evolving global environment. We aspire to foster innovation, leadership, and lifelong learning, contributing positively to society and the nation.                              
+                            </div>
+                            <div class="item">
+                                <h3>Mission</h3>
+                                <p>
+                                    Our mission is to provide high-quality technical education and professional training programs that equip students with practical skills and knowledge required by industries and society. We are committed to fostering a supportive learning environment, encouraging innovation, critical thinking, and ethical practices, while nurturing students to become competent, responsible, and visionary professionals.
+                                </p>                              
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Campus Story -->
+
+    <!-- Start Advisor 
+    ============================================= -->
+
+    <!-- End Advisor -->
+
+    <!-- Start Testimonials 
+    ============================================= -->
+
+    <!-- End Testimonials -->
+
+    <!-- Start Event 
+    ============================================= -->
+    <div class="event-area flex-less default-padding">
+        <div class="container">
+            <div class="row">
+                <div class="site-heading text-center">
+                    <div class="col-md-8 col-md-offset-2">
+                        <h2>Upcoming Events</h2>
+                        <p>
+                            Events are organized gatherings or activities, ranging from social and cultural celebrations
+                            to professional conferences and workshops.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="event-items">
+                    <!-- Single Item -->
+                    <div class="col-md-6 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/event4.jpeg" alt="Thumb">
+                            </div>
+                            <div class="info">
+                                <div class="info-box">
+                                    <div class="date">
+                                        <strong>16</strong> Apr, 2026
+                                    </div>
+                                    <div class="content">
+                                        <h4>
+                                            <a>Annual Graduation Ceremony</a>
+                                        </h4>
+                                        <ul>
+                                            <li><i class="fas fa-clock"></i> 10:00 AM – 2:00 PM</li>
+                                            <li><i class="fas fa-map-marked-alt"></i> Main Auditorium, Ceylon Institute of Technical Education and Training</li>
+                                        </ul>
+                                        <p>
+                                           Join us to celebrate the achievements of our students at the Annual Graduation Ceremony. A memorable day filled with recognition, joy, and inspiration.
+                                        </p>
+                                        <div class="bottom">
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-md-6 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/royal25.jpg" alt="Thumb">
+                            </div>
+                            <div class="info">
+                                <div class="info-box">
+                                    <div class="date">
+                                        <strong>08</strong> Jul, 2026
+                                    </div>
+                                    <div class="content">
+                                        <h4>
+                                            <a>Sports & Wellness Day</a>
+                                        </h4>
+                                        <ul>
+                                            <li><i class="fas fa-clock"></i> 8:00 AM – 5:00 PM</li>
+                                            <li><i class="fas fa-map-marked-alt"></i> Sports Complex, Ceylon Institute of Technical Education</li>
+                                        </ul>
+                                        <p>
+                                            Engage in exciting sports activities and wellness programs that encourage teamwork, fitness, and healthy competition among students.
+                                        </p>
+                                        <div class="bottom">
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-md-6 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/royal20.jpg" alt="Thumb">
+                            </div>
+                            <div class="info">
+                                <div class="info-box">
+                                    <div class="date">
+                                        <strong>19</strong> Sep, 2025
+                                    </div>
+                                    <div class="content">
+                                        <h4>
+                                            <a>International Cultural Fest</a>
+                                        </h4>
+                                        <ul>
+                                            <li><i class="fas fa-clock"></i> 3:00 PM – 7:00 PM</li>
+                                            <li><i class="fas fa-map-marked-alt"></i> College Open Grounds</li>
+                                        </ul>
+                                        <p>
+                                            Celebrate global diversity with performances, food, and art from different countries. A fun-filled event promoting cross-cultural understanding.
+                                        </p>
+                                        <div class="bottom">
+
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-md-6 col-sm-6 equal-height">
+                        <div class="item">
+                            <div class="thumb">
+                                <img src="img/royal22.jpg" alt="Thumb">
+                            </div>
+                            <div class="info">
+                                <div class="info-box">
+                                    <div class="date">
+                                        <strong>26</strong> Jan, 2026
+                                    </div>
+                                    <div class="content">
+                                        <h4>
+                                            <a>Science & Innovation Expo</a>
+                                        </h4>
+                                        <ul>
+                                            <li><i class="fas fa-clock"></i> 9:00 AM – 4:00 PM</li>
+                                            <li><i class="fas fa-map-marked-alt"></i> Main Hall, Ceylon Institute of Technical Education</li>
+                                        </ul>
+                                        <p>
+                                           Explore innovative projects and scientific ideas presented by our students. A platform for creativity, research, and learning.
+                                        </p>
+                                        <div class="bottom">
+
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+
+                </div>
+                <div class="more-btn col-md-12 text-center">
+                    <a href="event.html" class="btn btn-theme effect btn-md">View All Events</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Event -->
+
+    <!-- Start Fun Factor 
+    ============================================= -->
+    <!-- Fun Factor Area -->
+<div class="fun-factor-area default-padding text-center bg-fixed shadow dark-hard"
+     style="background-image: url(img/2440x1578.png); background-size: cover; background-position: center; color: #fff;">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-sm-6 item">
+                <div class="fun-fact">
+                    <div class="icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="info">
+                        <span class="timer" data-to="212" data-speed="2000">0</span>
+                        <span class="medium">National Awards</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6 item">
+                <div class="fun-fact">
+                    <div class="icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="info">
+                        <span class="timer" data-to="128" data-speed="2000">0</span>
+                        <span class="medium">Best Teachers</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6 item">
+                <div class="fun-fact">
+                    <div class="icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="info">
+                        <span class="timer" data-to="8970" data-speed="2500">0</span>
+                        <span class="medium">Students Enrolled</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6 item">
+                <div class="fun-fact">
+                    <div class="icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="info">
+                        <span class="timer" data-to="640" data-speed="2000">0</span>
+                        <span class="medium">Courses</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- FontAwesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Counter Script -->
+<script>
+    function animateCounters() {
+        $('.timer').each(function () {
+            var $this = $(this);
+            var countTo = $this.attr('data-to');
+            var speed = parseInt($this.attr('data-speed')) || 2000;
+
+            $({ countNum: $this.text() }).animate(
+                { countNum: countTo },
+                {
+                    duration: speed,
+                    easing: 'swing',
+                    step: function () {
+                        $this.text(Math.floor(this.countNum));
+                    },
+                    complete: function () {
+                        $this.text(this.countNum);
+                    }
+                }
+            );
+        });
+    }
+
+    // Trigger animation when section visible
+    $(window).on("scroll", function () {
+        var oTop = $('.fun-factor-area').offset().top - window.innerHeight;
+        if ($(window).scrollTop() > oTop) {
+            if (!$('.fun-factor-area').hasClass("counted")) {
+                animateCounters();
+                $('.fun-factor-area').addClass("counted");
+            }
+        }
+    });
+</script>
+
+    <!-- End Fun Factor -->
+
+    <!-- Start Blog 
+    ============================================= -->
+
+
+
+
+
+
+    <!-- End Blog -->
+
+
+    <!-- Start Footer 
+    ============================================= -->
+    <footer class="bg-dark text-light">
+        <div class="container">
+            <div class="f-items default-padding">
+                <div class="row">
+                    <!-- Single item -->
+                    <div class="col-md-4 col-sm-6 item equal-height">
+                        <div class="f-item about">
+                            <h4>Follow Us</h4>
+                            <p>
+                                Stay connected with us on social media to get the latest updates, news, and events from our institute. Join our online community and never miss an important announcement.
+                            </p>
+                            <div class="social-icons" >
+                                <a href="" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                <a href="" target="_blank"><i class="fab fa-instagram " ></i></a>
+                                <a href="" target="_blank"><i class="fab fa-twitter"></i></a>
+                                <a href="" target="_blank"><i class="fab fa-youtube"></i></a>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-2 col-sm-6 item equal-height">
+                        <div class="f-item link">
+                            <h4>Popular Courses</h4>
+                            <ul>
+                                <li>
+                                    <p>•	Business & Management</p>
+                                </li>
+                                <li>
+                                    <p>•	Technology & Computing</p>
+                                </li>
+                                <li>
+                                    <p>•	Design & Media</p>
+                                </li>
+                                <li>
+                                    <p>•	Healthcare</p>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-2 col-sm-6 item equal-height">
+                        <div class="f-item link">
+                            <h4>Active Links</h4>
+                            <ul>
+                                <li>
+                                    <a href="index.html"><i class="ti-angle-right"></i>Home</a>
+                                </li>
+                                <li>
+                                    <a href="about.html"><i class="ti-angle-right"></i>About</a>
+                                </li>
+                                <li>
+                                    <a href="course.html"><i class="ti-angle-right"></i> Courses</a>
+                                </li>
+                                <li>
+                                    <a href="event.html"><i class="ti-angle-right"></i> Events</a>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="col-md-4 col-sm-6 item equal-height">
+                        <div class="f-item popular-courses">
+                            <h4>Contact Us</h4>
+                            <ul>
+                                <li>
+                                    <p>Email : <span><a href="">ceylon.nvq@gmail.com</a></span></p>
+                                </li>
+                                <li>
+                                    <p>Address : <span>52/1B QUARRY ROAD DEHIWELA SRI LANKA  BRANCH 95 POINTPEDRO ROAD ARIYAKULAM JAFFNA SRI LANKA</span></p>
+                                </li>
+                                <li>
+                                    <p>Phone : <span>0773689517 <b>/</b> 0777421977 <b>/</b> 0117698750</span></p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+                </div>
+            </div>
+        </div>
+        <!-- Start Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="text-center" style="color: azure;">
+                           &copy; <a class="border-bottom">CEYLON INSTITUTE OF TECHNICAL EDUCATION AND TRAINING</a>, 2025. 
+                                    All Rights Reserved.
+                                    
+                               Designed By <i class="fa fa-heart" style="color: rgb(4, 149, 28);" aria-hidden="true"></i> 
+                                    <a href="https://webbuilders.lk" target="_blank">Webbuilders.lk</a>
+                                 </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- End Footer Bottom -->
+    </footer>
+    <!-- End Footer -->
+
+    <!-- jQuery Frameworks
+    ============================================= -->
+    <script src="assets/js/jquery-1.12.4.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/equal-height.min.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/jquery.easing.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/modernizr.custom.13711.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/progress-bar.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/count-to.js"></script>
+    <script src="assets/js/YTPlayer.min.js"></script>
+    <script src="assets/js/loopcounter.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/bootsnav.js"></script>
+    <script src="assets/js/main.js"></script>
+
+<!-- jQuery -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<!-- Bootstrap 3 JS -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+<script>
+  // Sticky navbar behavior
+  window.onscroll = function () {
+    const logoSection = document.getElementById("logo-section");
+    const menuNavbar = document.getElementById("menu-navbar");
+    const scrollTop = document.body.scrollTop || document.documentElement.scrollTop;
+    
+    if (scrollTop > 100) {
+      // Hide logo section and make menu navbar sticky
+      logoSection.classList.add("hide");
+      menuNavbar.classList.add("sticky");
+    } else {
+      // Show logo section and make menu navbar normal
+      logoSection.classList.remove("hide");
+      menuNavbar.classList.remove("sticky");
+    }
+  };
+</script>
+
+
+</body>
+
+</html>
